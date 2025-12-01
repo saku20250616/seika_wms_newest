@@ -1,0 +1,28 @@
+.large-text {
+    font-size: 18pt;
+}
+.pb-1 {
+    padding-bottom:1em;
+}
+.pl-1 {
+    padding-left: 1em;
+}
+.py-1 {
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+.col1 {
+    min-width:140px;
+    white-space: nowrap;
+}
+.col2 {
+    font-size:14pt;
+    white-space: nowrap;
+}
+.col3 {
+    min-width:110px;
+    white-space: nowrap;
+}
+span.unit {
+    font-size: 12pt;
+}

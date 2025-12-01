@@ -1,0 +1,260 @@
+body {
+/*    font-family:  游ゴシック体, 'Yu Gothic', YuGothic, 'ヒラギノ角ゴシック Pro', 'Hiragino Kaku Gothic Pro', メイリオ, Meiryo, Osaka, 'ＭＳ Ｐゴシック', 'MS PGothic', sans-serif; */
+    font-family: "Segoe UI",SegoeUI,"Yu Gothic UI","Meiryo UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+.content-wrapper {
+    background-color: rgb(244, 244, 244);
+}
+
+
+.table > tbody > tr > td { vertical-align: middle; }
+.form-inline .form-control.w120,
+.table > thead > tr > .w120 {  width:120px;  }
+.form-inline .form-control.w100,
+.table > thead > tr > .w100 {  width:100px;  }
+.form-inline .form-control.w90,
+.table > thead > tr > .w90 {  width:90px;  }
+.form-inline .form-control.w80,
+.table > thead > tr > .w80 {  width:80px;  }
+.form-inline .form-control.w70,
+.table > thead > tr > .w70 {  width:70px;  }
+.form-inline .form-control.w60,
+.table > thead > tr > .w60 {  width:60px;  }
+.form-inline .form-control.w50,
+.table > thead > tr > .w50 {  width:50px;  }
+.form-inline .form-control.w40,
+.table > thead > tr > .w40 {  width:40px;  }
+.input-num { text-align:right;}
+
+.datepicker .form-control[readonly] {
+    background-color:#ffffff;
+}
+
+.table-bordered,
+.table-bordered > thead > tr > th,
+.table-bordered > tbody > tr > th,
+.table-bordered > tfoot > tr > th,
+.table-bordered > thead > tr > td,
+.table-bordered > tbody > tr > td,
+.table-bordered > tfoot > tr > td {
+    border:1px solid #999999;
+}
+
+[v-cloak] {
+    display:none;
+}
+
+html {
+    font-size: 62.5%;
+}
+body {
+    color: #000000;
+    font-size:1.4rem;
+}
+.form-control {
+/*    padding: 6px; */
+    color: #000000;
+}
+.table-condensed > thead > tr > th,
+.table-condensed > tbody > tr > th,
+.table-condensed > tfoot > tr > th,
+.table-condensed > thead > tr > td,
+.table-condensed > tbody > tr > td,
+.table-condensed > tfoot > tr > td {
+    padding:3px;
+}
+
+.table td .form-group {
+    padding:0;
+    margin:0;
+}
+.table td .form-control {
+    margin: 0;
+    width:100%;
+    padding-left:2px;
+    padding-right:2px;
+}
+
+.table-lg > tbody > tr > td,
+.table-lg > thead > tr > th {
+    font-size:18px;
+}
+
+.form-group.has-error .form-control,
+.form-group.has-error .form-control:focus{
+    background-color:mistyrose;
+}
+
+.my-box {
+    background-color: #ffffff;
+    padding: 15px;
+}
+.content-header.content-header-fixed {
+    position:fixed;
+    z-index:10;
+    background-color: rgb(244, 244, 244);
+    width:100%;
+    top: 50px;
+}
+.content-header-fixed .my-box {
+    padding-bottom: 0;
+    overflow-x:hidden;
+}
+.content.body .my-box {
+    padding-top: 0;
+    margin-top: -1px;
+    overflow-x: auto;
+    overflow-y: visible;
+}
+
+.form-group.date {
+    width:160px;
+}
+
+
+/* table */
+.my-row input[type="checkbox"] {
+    -webkit-transform: scale(2);
+    -ms-transform: scale(2);
+    transform: scale(2);
+}
+.my-row .form-control,
+.my-row .form-control[readonly] {
+    background-color: transparent;
+}
+.my-row td.inputable {
+    background-color: aliceblue;
+}
+.my-row .form-control:focus,
+.my-row [readonly].form-control:focus {
+    background-color: aliceblue;
+    border:1px solid #00a7d0;
+}
+
+/* スピンボタン（上下ボタン）を非表示 */
+.my-row input[type=date]::-webkit-inner-spin-button,
+.my-row input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+/* clearボタンの非表示 */
+.my-row input[type=date]::-webkit-clear-button {
+    -webkit-appearance: none;
+}
+/* カレンダーのインジケータ（▼）を非表示 */
+.my-row input[type=date]::-webkit-calendar-picker-indicator {
+    color: transparent;
+    position: relative;
+}
+/* fontAwesomeのカレンダーアイコンをインジケータにする */
+.my-row input[type=date]::-webkit-calendar-picker-indicator:before {
+    color: #666;
+    font-family: FontAwesome;
+    content: "\f073"; /* fa-calendar */
+    position: absolute;
+    left: -5px;
+    top: -5px;
+}
+
+.my-row.new {
+    background-color: #eeeeee;
+}
+.my-row.deleted {
+    background-color: #aaa;
+    text-decoration: line-through;
+}
+.my-row.deleted .form-control,
+.my-row.deleted .form-control[readonly] {
+    text-decoration: line-through;
+    background-color:#ccc;
+}
+
+.datepicker .datepicker-days td.disabled.day {
+    background-color:#eeeeee;
+    border-radius: 0;
+}
+.datepicker .datepicker-days td:hover {
+    font-weight: bold;
+    background-color: aliceblue;
+}
+
+/* toast position */
+.alert.et-wrapper.et-top {
+    top: 53px;
+}
+
+.bottom-buttons {
+    margin-top:15px;
+    text-align:center;
+}
+.bottom-buttons .btn { width: 180px; }
+
+.table > tbody > tr.my-row > td{
+    /*overflow: hidden;*/
+    overflow: visible;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+}
+
+.jump-button {
+    width:50px;
+    height:50px;
+    padding:0;
+    background-color: #000;
+    border-radius: 10px;
+    opacity: 0.3;
+}
+.jump-button a {
+    width:100%;
+    height:100%;
+    display:block;
+    text-align:center;
+    color: white;
+}
+
+.jump-button.top {
+    position:fixed;
+    top:60px;
+    right:10px;
+    z-index:50;
+}
+
+.jump-button.bottom {
+    position:fixed;
+    bottom:20px;
+    right:10px;
+    z-index:50;
+}
+.fade-enter-active, .fade-leave-active {
+    transition: opacity .5s
+}
+.fade-enter, .fade-leave {
+    opacity: 0
+}
+
+.form-inline .form-control,
+.form-inline .form-group {
+    margin-right:4px;
+}
+.navbar-text.area-name {
+    font-weight:bold;
+    font-size: 110%;
+    color: yellow;
+    padding:0;
+    margin:15px 10px 0 10px;
+}
+@media print {
+    @page {
+        size: landscape;
+        margin: 20px 10px;
+        @bottom-right {
+            content: counter(page) " of " counter(pages);
+        }
+    }
+}

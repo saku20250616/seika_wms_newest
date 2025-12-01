@@ -1,0 +1,495 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2018-02-15 09:44+0900\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: Controller/CentersController.php:59;90
+msgid "The center has been saved."
+msgstr ""
+
+#: Controller/CentersController.php:63;94
+msgid "The center could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/CentersController.php:113
+msgid "The center has been deleted."
+msgstr ""
+
+#: Controller/CentersController.php:115
+msgid "The center could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/GroupsController.php:58;85
+msgid "The group has been saved."
+msgstr ""
+
+#: Controller/GroupsController.php:62;89
+msgid "The group could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/GroupsController.php:109
+msgid "The group has been deleted."
+msgstr ""
+
+#: Controller/GroupsController.php:111
+msgid "The group could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/HacchuController.php:223;253
+msgid "The hacchu has been saved."
+msgstr ""
+
+#: Controller/HacchuController.php:227;257
+msgid "The hacchu could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/HacchuController.php:278
+msgid "The hacchu has been deleted."
+msgstr ""
+
+#: Controller/HacchuController.php:280
+msgid "The hacchu could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/KeppinController.php:78;103
+msgid "The keppin has been saved."
+msgstr ""
+
+#: Controller/KeppinController.php:82;107
+msgid "The keppin could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/KeppinController.php:125
+msgid "The keppin has been deleted."
+msgstr ""
+
+#: Controller/KeppinController.php:127
+msgid "The keppin could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/NyukaYoteiController.php:183;211
+msgid "The nyuka yotei has been saved."
+msgstr ""
+
+#: Controller/NyukaYoteiController.php:187;215
+msgid "The nyuka yotei could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/NyukaYoteiController.php:236
+msgid "The nyuka yotei has been deleted."
+msgstr ""
+
+#: Controller/NyukaYoteiController.php:238
+msgid "The nyuka yotei could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/ProductsController.php:68;96
+msgid "The product has been saved."
+msgstr ""
+
+#: Controller/ProductsController.php:72;100
+msgid "The product could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/ProductsController.php:121
+msgid "The product has been deleted."
+msgstr ""
+
+#: Controller/ProductsController.php:123
+msgid "The product could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/StaffsController.php:66;97
+msgid "The staff has been saved."
+msgstr ""
+
+#: Controller/StaffsController.php:70;101
+msgid "The staff could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/StaffsController.php:124
+msgid "The staff has been deleted."
+msgstr ""
+
+#: Controller/StaffsController.php:126
+msgid "The staff could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/VendorsController.php:114
+msgid "The vendor has been deleted."
+msgstr ""
+
+#: Controller/VendorsController.php:116
+msgid "The vendor could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/WarehousesController.php:59;91
+msgid "The warehouse has been saved."
+msgstr ""
+
+#: Controller/WarehousesController.php:63;95
+msgid "The warehouse could not be saved. Please, try again."
+msgstr ""
+
+#: Controller/WarehousesController.php:115
+msgid "The warehouse has been deleted."
+msgstr ""
+
+#: Controller/WarehousesController.php:117
+msgid "The warehouse could not be deleted. Please, try again."
+msgstr ""
+
+#: Controller/YosokuTanaoroshiController.php:36
+msgid "Invalid %s"
+msgstr ""
+
+#: Controller/YosokuTanaoroshiController.php:36
+msgid "post"
+msgstr ""
+
+#: Template/Centers/add.ctp:5;42
+#: Template/Centers/index.ctp:7
+#: Template/Products/add.ctp:5;41
+#: Template/Staffs/add.ctp:4;38
+#: Template/Staffs/index.ctp:7
+#: Template/Vendors/add.ctp:5;42
+#: Template/Vendors/index.ctp:7
+#: Template/Warehouses/add.ctp:5;38
+#: Template/Warehouses/index.ctp:7
+msgid "新規登録"
+msgstr ""
+
+#: Template/Centers/add.ctp:9
+#: Template/Centers/edit.ctp:9
+#: Template/Products/add.ctp:9
+#: Template/Products/edit.ctp:9
+#: Template/Staffs/add.ctp:8
+#: Template/Staffs/edit.ctp:9
+#: Template/Vendors/add.ctp:9
+#: Template/Vendors/edit.ctp:9
+#: Template/Warehouses/add.ctp:9
+#: Template/Warehouses/edit.ctp:9
+msgid "一覧に戻る"
+msgstr ""
+
+#: Template/Centers/add.ctp:22
+#: Template/Centers/edit.ctp:22
+#: Template/Products/add.ctp:22
+#: Template/Products/edit.ctp:22
+#: Template/Staffs/add.ctp:21
+#: Template/Staffs/edit.ctp:22
+#: Template/Vendors/add.ctp:22
+#: Template/Vendors/edit.ctp:22
+#: Template/Warehouses/add.ctp:22
+#: Template/Warehouses/edit.ctp:22
+msgid "入力フォーム"
+msgstr ""
+
+#: Template/Centers/edit.ctp:5
+#: Template/Centers/index.ctp:59
+#: Template/Products/edit.ctp:5
+#: Template/Staffs/edit.ctp:5;39
+#: Template/Staffs/index.ctp:48
+#: Template/Vendors/edit.ctp:5
+#: Template/Vendors/index.ctp:58
+#: Template/Warehouses/edit.ctp:5
+#: Template/Warehouses/index.ctp:53
+msgid "編集"
+msgstr ""
+
+#: Template/Centers/edit.ctp:42
+#: Template/Products/edit.ctp:41
+#: Template/Vendors/edit.ctp:42
+#: Template/Warehouses/edit.ctp:38
+msgid "更新"
+msgstr ""
+
+#: Template/Centers/index.ctp:17
+#: Template/Groups/index.ctp:16
+#: Template/Products/index.ctp:23
+#: Template/Staffs/index.ctp:17
+#: Template/Vendors/index.ctp:17
+#: Template/Warehouses/index.ctp:17
+msgid "List of"
+msgstr ""
+
+#: Template/Centers/index.ctp:21
+#: Template/Products/index.ctp:28
+#: Template/Staffs/index.ctp:23
+#: Template/Vendors/index.ctp:21
+#: Template/Warehouses/index.ctp:21
+msgid "検索条件を入力してください"
+msgstr ""
+
+#: Template/Centers/index.ctp:23
+#: Template/Products/index.ctp:30
+#: Template/Staffs/index.ctp:25
+#: Template/Vendors/index.ctp:23
+#: Template/Warehouses/index.ctp:23
+msgid "検索"
+msgstr ""
+
+#: Template/Centers/index.ctp:41
+#: Template/Groups/index.ctp:37
+#: Template/Vendors/index.ctp:40
+#: Template/Warehouses/index.ctp:38
+msgid "Actions"
+msgstr ""
+
+#: Template/Centers/index.ctp:60
+#: Template/Staffs/index.ctp:49
+#: Template/Vendors/index.ctp:59
+#: Template/Warehouses/index.ctp:54
+msgid "削除"
+msgstr ""
+
+#: Template/Centers/index.ctp:60
+#: Template/Groups/index.ctp:49
+#: Template/Vendors/index.ctp:59
+#: Template/Warehouses/index.ctp:54
+msgid "Confirm to delete this entry?"
+msgstr ""
+
+#: Template/Centers/view.ctp:3
+#: Template/Warehouses/view.ctp:29
+msgid "Center"
+msgstr ""
+
+#: Template/Centers/view.ctp:7
+#: Template/Groups/add.ctp:9
+#: Template/Groups/edit.ctp:9
+#: Template/Groups/view.ctp:8
+#: Template/Layout/error.ctp:43
+#: Template/Products/view.ctp:7
+#: Template/Staffs/view.ctp:7
+#: Template/Vendors/view.ctp:7
+#: Template/Warehouses/view.ctp:8
+msgid "Back"
+msgstr ""
+
+#: Template/Centers/view.ctp:19
+#: Template/Groups/view.ctp:20
+#: Template/Products/view.ctp:19
+#: Template/Staffs/view.ctp:19
+#: Template/Vendors/view.ctp:19
+#: Template/Warehouses/view.ctp:20
+msgid "Information"
+msgstr ""
+
+#: Template/Centers/view.ctp:24
+#: Template/Groups/view.ctp:25
+#: Template/Products/view.ctp:28
+#: Template/Staffs/view.ctp:24
+#: Template/Vendors/view.ctp:24
+#: Template/Warehouses/view.ctp:25
+msgid "Name"
+msgstr ""
+
+#: Template/Centers/view.ctp:28
+#: Template/Vendors/view.ctp:28
+msgid "Zip"
+msgstr ""
+
+#: Template/Centers/view.ctp:32
+#: Template/Vendors/view.ctp:32
+msgid "Address1"
+msgstr ""
+
+#: Template/Centers/view.ctp:36
+#: Template/Vendors/view.ctp:36
+msgid "Address2"
+msgstr ""
+
+#: Template/Centers/view.ctp:40
+#: Template/Vendors/view.ctp:40
+msgid "Tel"
+msgstr ""
+
+#: Template/Centers/view.ctp:44
+#: Template/Vendors/view.ctp:44
+msgid "Fax"
+msgstr ""
+
+#: Template/Centers/view.ctp:50
+#: Template/Groups/view.ctp:35
+#: Template/Warehouses/view.ctp:35
+msgid "Order No"
+msgstr ""
+
+#: Template/Centers/view.ctp:55
+#: Template/Groups/view.ctp:40
+#: Template/Products/view.ctp:51
+#: Template/Staffs/view.ctp:43
+#: Template/Vendors/view.ctp:55
+#: Template/Warehouses/view.ctp:40
+msgid "Deleted"
+msgstr ""
+
+#: Template/Centers/view.ctp:60
+#: Template/Products/view.ctp:56
+#: Template/Staffs/view.ctp:48
+#: Template/Vendors/view.ctp:60
+#: Template/Warehouses/view.ctp:45
+msgid "Disable Flg"
+msgstr ""
+
+#: Template/Centers/view.ctp:62
+#: Template/Products/view.ctp:58
+#: Template/Staffs/view.ctp:50
+#: Template/Vendors/view.ctp:62
+#: Template/Warehouses/view.ctp:47
+msgid "Yes"
+msgstr ""
+
+#: Template/Centers/view.ctp:62
+#: Template/Products/view.ctp:58
+#: Template/Staffs/view.ctp:50
+#: Template/Vendors/view.ctp:62
+#: Template/Warehouses/view.ctp:47
+msgid "No"
+msgstr ""
+
+#: Template/Groups/add.ctp:5
+msgid "Add"
+msgstr ""
+
+#: Template/Groups/add.ctp:22
+#: Template/Groups/edit.ctp:22
+msgid "Form"
+msgstr ""
+
+#: Template/Groups/add.ctp:37
+#: Template/Groups/edit.ctp:37
+msgid "Save"
+msgstr ""
+
+#: Template/Groups/edit.ctp:5
+#: Template/Groups/index.ctp:48
+msgid "Edit"
+msgstr ""
+
+#: Template/Groups/index.ctp:6
+msgid "New"
+msgstr ""
+
+#: Template/Groups/index.ctp:20
+msgid "Fill in to start search"
+msgstr ""
+
+#: Template/Groups/index.ctp:22
+msgid "Filter"
+msgstr ""
+
+#: Template/Groups/index.ctp:47
+msgid "View"
+msgstr ""
+
+#: Template/Groups/index.ctp:49
+msgid "Delete"
+msgstr ""
+
+#: Template/Groups/view.ctp:4
+#: Template/Products/view.ctp:40
+msgid "Group"
+msgstr ""
+
+#: Template/Groups/view.ctp:29
+#: Template/Products/view.ctp:36
+msgid "Category"
+msgstr ""
+
+#: Template/Layout/error.ctp:35
+msgid "Error"
+msgstr ""
+
+#: Template/Layout/login.ctp:34
+msgid "Sign in to start your session"
+msgstr "ログインしてください。"
+
+#: Template/Layout/login.ctp:44
+msgid "OR"
+msgstr ""
+
+#: Template/Layout/login.ctp:45
+msgid "Sign in using Facebook"
+msgstr ""
+
+#: Template/Layout/login.ctp:46
+msgid "Sign in using Google+"
+msgstr ""
+
+#: Template/Layout/login.ctp:55
+msgid "I forgot my password"
+msgstr ""
+
+#: Template/Layout/login.ctp:60
+msgid "Register a new membership"
+msgstr ""
+
+#: Template/Products/import.ctp:9
+msgid "一覧へ戻る"
+msgstr ""
+
+#: Template/Products/index.ctp:9
+msgid "インポート"
+msgstr ""
+
+#: Template/Products/view.ctp:3
+msgid "Product"
+msgstr ""
+
+#: Template/Products/view.ctp:24
+msgid "Cd"
+msgstr ""
+
+#: Template/Products/view.ctp:32
+msgid "Kana"
+msgstr ""
+
+#: Template/Products/view.ctp:46
+msgid "Irisuu"
+msgstr ""
+
+#: Template/Staffs/index.ctp:49
+msgid "削除してよろしいですか?"
+msgstr ""
+
+#: Template/Staffs/view.ctp:3
+msgid "Staff"
+msgstr ""
+
+#: Template/Staffs/view.ctp:28
+msgid "Store"
+msgstr ""
+
+#: Template/Staffs/view.ctp:32
+msgid "Username"
+msgstr ""
+
+#: Template/Staffs/view.ctp:38
+msgid "Staff Kbn"
+msgstr ""
+
+#: Template/Vendors/view.ctp:3
+msgid "Vendor"
+msgstr ""
+
+#: Template/Vendors/view.ctp:48
+msgid "Email"
+msgstr ""
+
+#: Template/Warehouses/view.ctp:4
+msgid "Warehouse"
+msgstr ""
+

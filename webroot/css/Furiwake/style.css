@@ -1,0 +1,119 @@
+#main {
+    height:100vh;
+}
+
+.table-left {
+    float: left;
+}
+
+.table-right {
+    float: right;
+}
+
+.table-wrapper {
+}
+
+.table-wrapper:after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.table-wrapper .table {
+    table-layout: fixed;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table-wrapper .table-div {
+    height: 100%;
+}
+
+.table-wrapper .table-right {
+}
+
+.table-div th {
+    text-align: center
+}
+
+.table-div td.w60 {
+    width: 60px;
+}
+
+.table-div input[type=number] {
+    text-align: center;
+}
+
+.table-div input[type=number]::-webkit-inner-spin-button,
+.table-div input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.buttons .btn {
+    margin: 0 10px;
+}
+
+.table-wrapper-body .table-div {
+    overflow-x: scroll;
+    overflow-y: hidden;
+/*    -ms-overflow-style: none; */
+}
+.table-wrapper-body .table-div.table-right {
+    overflow-y: scroll;
+    overflow-x: scroll;
+}
+
+/*
+.custom-scrollbar::-webkit-scrollbar {
+    width: 0;
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar:horizontal {
+    width: 100%;
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #CCCCCC;
+}
+
+
+.table-right::-webkit-scrollbar {
+    width: 0;
+    backgrond: transparent;
+}
+
+.table-right::-webkit-scrollbar:vertical {
+    width: 12px;
+}
+
+.table-right::-webkit-scrollbar:horizontal {
+    width: 100%;
+    background: transparent;
+}
+
+.table-right::-webkit-scrollbar-thumb {
+    background: #CCCCCC;
+}
+*/
+.table td.text-danger {
+    background-color: #f2dede;
+}
+
+.my-row td {
+    height:43px;
+}
+
+/* モーダル */
+/*.v--modal-overlay[data-modal="dialog"] .vue-dialog {*/
+    /*font-size: 1.8rem;*/
+/*}*/

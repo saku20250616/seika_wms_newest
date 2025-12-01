@@ -1,0 +1,13 @@
+body {
+    padding: 0 1em;
+}
+@media print {
+    @page {
+        size: A4;
+        margin: 12.7mm 9.7mm;
+    } /* A4横 */
+
+    .table {
+        font-size:11px;
+    }
+}

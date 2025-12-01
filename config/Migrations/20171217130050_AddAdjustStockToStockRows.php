@@ -1,0 +1,24 @@
+<?php
+use Migrations\AbstractMigration;
+
+class AddAdjustStockToStockRows extends AbstractMigration
+{
+    /**
+     * Change Method.
+     *
+     * More information on this method is available here:
+     * http://docs.phinx.org/en/latest/migrations.html#the-change-method
+     * @return void
+     */
+    public function change()
+    {
+        $table = $this->table('t_stock_rows');
+        $table->addColumn('adjust_stock', 'integer', [
+            'comment' => '調整在庫数',
+            'default' => null,
+            'null' => true,
+            'after' => 'actualy_stock',
+        ]);
+        $table->update();
+    }
+}
